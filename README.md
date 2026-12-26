@@ -1,4 +1,9 @@
-# GrovX
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/hero.svg">
+    <img src=".github/readme/light/hero.svg" alt="GrovX: Grover&#x27;s search, run gate by gate against linear search." width="100%">
+  </picture>
+</p>
 
 **GrovX** (Quantum Search Lab) is an application-driven implementation and evaluation of **Grover's search algorithm**, built as a multi-page React website.
 
@@ -6,7 +11,47 @@
 
 The application: recovering one secret item (an n-bit unlock code, or a record in an unsorted table) from a yes/no check, compared against classical linear search on queries, time, qubits, gate counts, noise tolerance and practical advantage.
 
-## Pages
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/stats.svg">
+    <img src=".github/readme/light/stats.svg" alt="O(sqrt N) oracle queries; 96.1% success, N = 16, k = 3; 6 pages; 0 servers or API keys" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/card-1.svg">
+    <img src=".github/readme/light/card-1.svg" alt="Lab: Classical search and Grover side by side, with amplitudes per iteration." width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/card-2.svg">
+    <img src=".github/readme/light/card-2.svg" alt="Benchmarks: Sweeps N = 2^n, checks the simulator against theory, exports CSV." width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/card-3.svg">
+    <img src=".github/readme/light/card-3.svg" alt="Resources: Qubits, Toffoli and CNOT counts, and noise-aware success." width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/card-4.svg">
+    <img src=".github/readme/light/card-4.svg" alt="Evaluation: Findings, comparison, limitations and references." width="49%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/flow.svg">
+    <img src=".github/readme/light/flow.svg" alt="The circuit: oracle and diffusion repeat about sqrt(N) times: H on all qubits, then Oracle, then Diffusion, then Measure" width="100%">
+  </picture>
+</p>
+
+<a id="pages"></a>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-01.svg">
+    <img src=".github/readme/light/h-01.svg" alt="Pages" width="100%">
+  </picture>
+</p>
 
 | Page | What it does |
 |---|---|
@@ -17,7 +62,14 @@ The application: recovering one secret item (an n-bit unlock code, or a record i
 | Resources | Qubits, Toffoli/CNOT counts, noise-aware success, quantum vs classical run time, crossover chart |
 | Evaluation | Findings, comparison, key-search application, advantages, limitations, conclusion, references |
 
-## Run locally
+<a id="run-locally"></a>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-02.svg">
+    <img src=".github/readme/light/h-02.svg" alt="Run locally" width="100%">
+  </picture>
+</p>
 
 Requires Node 18 or newer.
 
@@ -37,7 +89,14 @@ npm run preview    # serve the production build locally
 npm test           # unit tests: simulator, Grover circuit, resource model
 ```
 
-## Deploy to GitHub Pages
+<a id="deploy-to-github-pages"></a>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-03.svg">
+    <img src=".github/readme/light/h-03.svg" alt="Deploy to GitHub Pages" width="100%">
+  </picture>
+</p>
 
 The repository is `Kavin-JS/GrovX`. There are two ways to publish; use either one.
 
@@ -63,7 +122,14 @@ If you change the source code, rebuild the folder with `npm run build:docs` and 
 - The app uses hash routing (`/#/lab`), so no server-side redirects or `404.html` are needed.
 - No backend, database, API keys or environment variables are used. Everything runs in the browser.
 
-## How the quantum part is implemented
+<a id="how-the-quantum-part-is-implemented"></a>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-04.svg">
+    <img src=".github/readme/light/h-04.svg" alt="How the quantum part is implemented" width="100%">
+  </picture>
+</p>
 
 - `src/quantum/simulator.js`: state-vector simulator with the gates H, X and multi-controlled Z (all real-valued, so the simulation is exact).
 - `src/quantum/grover.js`: builds Grover's circuit as an explicit gate list (oracle = X, MCZ, X; diffusion = H, X, MCZ, X, H) and runs it gate by gate.
@@ -71,7 +137,14 @@ If you change the source code, rebuild the folder with `npm run build:docs` and 
 - `src/classical/linearSearch.js`: the classical baseline.
 - `tests/grover.test.js`: checks that the simulated success probability equals sin^2((2k+1)theta) for every iteration count.
 
-## Project structure
+<a id="project-structure"></a>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-05.svg">
+    <img src=".github/readme/light/h-05.svg" alt="Project structure" width="100%">
+  </picture>
+</p>
 
 ```
 GrovX/
@@ -91,10 +164,24 @@ GrovX/
 ├── LICENSE  README.md  .gitignore
 ```
 
-## Note on the results
+<a id="note-on-the-results"></a>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-06.svg">
+    <img src=".github/readme/light/h-06.svg" alt="Note on the results" width="100%">
+  </picture>
+</p>
 
 The simulator runs on a classical CPU, so its wall-clock time is much larger than classical search. Grover's advantage is a reduction in oracle queries (O(N) to O(sqrt N)) on quantum hardware, not faster simulation. Resource and noise figures are back-of-envelope estimates and are labelled as such.
 
-## License
+<a id="license"></a>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-07.svg">
+    <img src=".github/readme/light/h-07.svg" alt="License" width="100%">
+  </picture>
+</p>
 
 MIT, see `LICENSE`.
