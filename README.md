@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-**GrovX** (Quantum Search Lab) is an application-driven implementation and evaluation of **Grover's search algorithm**, built as a multi-page React website.
+I built **GrovX** (Quantum Search Lab), an application-driven implementation and evaluation of **Grover's search algorithm**, as a multi-page React website.
 
 **Live site:** https://Kavin-JS.github.io/GrovX/
 
@@ -185,3 +185,10 @@ The simulator runs on a classical CPU, so its wall-clock time is much larger tha
 </p>
 
 MIT, see `LICENSE`.
+
+---
+
+<p align="center">
+  Built by me, <a href="https://github.com/Kavin-JS">Kavin J S</a>.<br>
+  <a href="https://kavinjs.me">Portfolio</a> · <a href="https://www.linkedin.com/in/kavinjs/">LinkedIn</a> · <a href="https://leetcode.com/u/kavinjs/">LeetCode</a> · <a href="mailto:kavinjs.dev@gmail.com">Email</a>
+</p>
