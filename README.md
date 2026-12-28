@@ -19,6 +19,13 @@ The application: recovering one secret item (an n-bit unlock code, or a record i
 </p>
 
 <p align="center">
+  <img src=".github/readme/screenshots/lab.png" alt="The lab: linear search and Grover on the same problem" width="49%">
+  <img src=".github/readme/screenshots/benchmarks.png" alt="Benchmarks page with query counts and success probability" width="49%">
+</p>
+
+<p align="center"><sub>The lab and the benchmarks page.</sub></p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/card-1.svg">
     <img src=".github/readme/light/card-1.svg" alt="Lab: Classical search and Grover side by side, with amplitudes per iteration." width="49%">
