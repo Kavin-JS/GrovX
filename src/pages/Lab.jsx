@@ -137,7 +137,7 @@ export default function Lab() {
             <div className="card">
               <h3>Classical: linear search</h3>
               <div className="stats">
-                <Stat value={S.label(result.targets[0], result.n)} label="found" />
+                <Stat value={S.label(result.classical.index, result.n)} label="found" />
                 <Stat value={result.classical.queries.toLocaleString()} label="queries (this run)" />
                 <Stat value={fmt((result.N + 1) / (result.M + 1))} label="queries on average" />
                 <Stat value={fmt(result.N - result.M + 1)} label="queries, worst case" />
