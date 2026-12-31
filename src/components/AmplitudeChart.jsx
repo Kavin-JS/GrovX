@@ -7,8 +7,9 @@ import { useIsNarrow } from '../hooks/useMediaQuery.js';
  * Signed amplitude of every basis state. For large N the states are grouped into
  * at most 128 bins (largest amplitude per bin, and the marked item always wins its bin).
  */
-export default function AmplitudeChart({ amps, targets, height = 260 }) {
-  const c = useThemeColors();
+export default function AmplitudeChart({ amps, targets, height = 260, colors }) {
+  const theme = useThemeColors();
+  const c = { ...theme, ...colors };
   const narrow = useIsNarrow();
   const data = useMemo(() => {
     const N = amps.length;
