@@ -1,0 +1,48 @@
+.film { --f-bg: #07050f; --f-violet: #7c5cff; --f-hit: #ff4d6d; --f-display: "Bricolage Grotesque", system-ui, sans-serif; margin: 0 calc(50% - 50vw) 64px; background: var(--f-bg); color: #fff; }
+.film h1, .film h2 { font-family: var(--f-display); font-weight: 800; text-transform: uppercase; letter-spacing: -0.035em; line-height: .88; margin: 0; padding: 0; border: 0; background: none; color: #fff; }
+.film h2::before { content: none; counter-increment: none; }
+.film h1 { font-size: clamp(3.2rem, 9.2vw, 9rem); }
+.film h1 span { display: block; color: #b7a6ff; text-shadow: 0 0 44px rgba(124,92,255,.75); }
+.film h2 { font-size: clamp(2.5rem, 6.4vw, 6.4rem); }
+.film p { color: #dcd8f2; font-size: clamp(1rem, 1.4vw, 1.25rem); line-height: 1.5; max-width: 34ch; margin: 18px 0 0; }
+.film .actions { margin-top: 26px; }
+.film .btn { background: #fff; border-color: #fff; color: #07050f; }
+.film .btn.ghost { background: rgba(7,5,15,.6); border-color: var(--f-violet); color: #fff; }
+.film-kicker, .film-num, .film-cue, .film-stat span { font: 500 .74rem "IBM Plex Mono", ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; }
+.film-kicker, .film-num { color: #ff8fa3; margin-bottom: 18px; }
+.film-stat { margin-top: 22px; border-top: 1px solid rgba(255,255,255,.28); padding-top: 10px; max-width: 420px; }
+.film-stat span { display: block; color: #a99fd6; }
+.film-stat b { display: block; font: 800 clamp(1.8rem, 3.6vw, 3.4rem)/1.1 var(--f-display); font-variant-numeric: tabular-nums; margin-top: 4px; }
+.film-stat em { font-style: normal; }
+.film-stat.hot b { color: var(--f-hit); text-shadow: 0 0 30px rgba(255,77,109,.7); }
+.film-readout { display: grid; grid-template-columns: auto auto; gap: 28px; justify-content: start; }
+
+.film-live { height: 760vh; }
+.film-pin { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+.film-stage, .film-stage canvas, .film-shade { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.film-shade { pointer-events: none; background: linear-gradient(90deg, rgba(7,5,15,.92), rgba(7,5,15,.6) 30%, transparent 55%), radial-gradient(ellipse at 60% 45%, transparent 50%, rgba(7,5,15,.75)); }
+.film-live .film-hero, .film-chapter { position: absolute; left: clamp(20px, 6vw, 112px); top: 46%; width: min(92vw, 640px); transform: translateY(calc(-50% + (1 - var(--in, 1)) * 48px)); }
+.film-chapter { pointer-events: none; }
+.film-hero { text-shadow: 0 2px 18px #07050f; }
+.film-cue { margin-top: 34px; color: #a99fd6; }
+.film-cue::after { content: ""; display: block; width: 1px; height: 36px; margin-top: 10px; background: linear-gradient(#fff, transparent); animation: film-cue 1.6s ease-in-out infinite; transform-origin: top; }
+@keyframes film-cue { 0% { transform: scaleY(0); } 60% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
+.film-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(255,255,255,.08); }
+.film-bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--f-violet), var(--f-hit)); transform: scaleX(0); transform-origin: left; }
+
+.film-static { padding: 48px clamp(20px, 6vw, 112px); }
+.film-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; padding: 40px 0; border-bottom: 1px solid #2a2258; }
+.film-row canvas { width: 100%; height: auto; }
+
+@media (max-width: 900px) {
+  .film-shade { background: linear-gradient(0deg, rgba(7,5,15,.95) 18%, rgba(7,5,15,.7) 40%, transparent 62%); }
+  .film-live .film-hero, .film-chapter { left: 20px; right: 20px; width: auto; top: auto; bottom: 28px; transform: translateY(calc((1 - var(--in, 1)) * 32px)); }
+  .film-live .film-hero { bottom: auto; top: 28px; }
+  .film h1 { font-size: clamp(2.8rem, 13.5vw, 6rem); }
+  .film h2 { font-size: clamp(2.2rem, 11vw, 4.5rem); }
+  .film p { font-size: .98rem; margin-top: 12px; }
+  .film-kicker, .film-num { margin-bottom: 10px; font-size: .66rem; }
+  .film-stat { margin-top: 14px; }
+  .film-cue { display: none; }
+  .film-row { grid-template-columns: minmax(0, 1fr); }
+}

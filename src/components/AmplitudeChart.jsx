@@ -37,9 +37,11 @@ export default function AmplitudeChart({ amps, targets, height = 260, colors }) 
           <XAxis dataKey="label" hide />
           <YAxis tick={{ fill: c.muted, fontSize: 12 }} stroke={c.muted} width={narrow ? 40 : 52} tickFormatter={(v) => v.toFixed(2)} domain={['auto', 'auto']} />
           <Tooltip
+            cursor={{ fill: 'rgba(124,92,255,.14)' }}
+            itemStyle={{ color: theme.ink }}
             formatter={(v) => [Number(v).toFixed(4), 'amplitude']}
             labelFormatter={(l) => 'state ' + l}
-            contentStyle={{ background: c.surface, border: `1px solid ${c.line}`, color: c.ink }}
+            contentStyle={{ background: theme.surface, border: `1px solid ${theme.line}`, borderRadius: 10, color: theme.ink }}
           />
           <ReferenceLine y={0} stroke={c.muted} />
           <Bar dataKey="v" isAnimationActive={false}>

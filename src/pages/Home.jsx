@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
+import Film from '../components/Film.jsx';
 import AmplitudeChart from '../components/AmplitudeChart.jsx';
 import { runGrover, optimalIterations } from '../quantum/grover.js';
 import { fmt } from '../utils/format.js';
@@ -46,20 +47,11 @@ const contents = [
 export default function Home() {
   return (
     <>
-      <header className="page-head hero">
-        <div>
-          <div className="kicker">Quantum computing · Grover's search algorithm</div>
-          <h1>Quantum Search Lab</h1>
-          <p className="standfirst">
-            An implementation and evaluation of Grover's algorithm against classical linear search, on queries, run time, qubits, gates and noise.
-          </p>
-          <div className="actions">
-            <Link className="btn" to="/lab">Open the lab</Link>
-            <Link className="btn ghost" to="/benchmarks">View the results</Link>
-          </div>
-        </div>
+      <Film />
+
+      <div className="page-head">
         <MiniDemo />
-      </header>
+      </div>
 
       <div className="abstract">
         <div className="label">Abstract</div>
